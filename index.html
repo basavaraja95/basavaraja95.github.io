@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Basavaraja's personal portfolio, biodata and resume.">
+  <title>Basavaraja | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home">B<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <nav id="nav">
+      <a href="#about">About</a><a href="#biodata">Biodata</a><a href="#resume">Resume</a>
+      <a href="#skills">Skills</a><a href="#github">GitHub</a><a href="#qr">QR Code</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">PERSONAL PORTFOLIO</p>
+        <h1>Hello, I'm<br><span>Basavaraja.</span></h1>
+        <p class="intro">Computer Science Engineering student at MMEC, Belagavi. Welcome to my personal website.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#resume">View Resume</a>
+          <a class="button secondary" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="avatar">B</div>
+        <p class="card-label">STUDENT PORTFOLIO</p>
+        <h2>Basavaraja</h2>
+        <p>Computer Science Engineering</p>
+        <div class="mini-line"></div>
+        <p class="muted">USN: 2MM24CS012</p>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <p class="eyebrow">INTRODUCTION</p><h2 class="section-title">About me</h2>
+      <p class="section-text">I am Basavaraja, a Computer Science Engineering student at MMEC, Belagavi. This website brings together my biodata, education, skills, resume and GitHub profile. I am interested in learning programming and building useful web projects.</p>
+    </section>
+
+    <section class="section" id="biodata">
+      <p class="eyebrow">PERSONAL DETAILS</p><h2 class="section-title">Biodata</h2>
+      <div class="details-grid">
+        <div class="detail"><span>Full name</span><strong>Basavaraja</strong></div>
+        <div class="detail"><span>USN</span><strong>2MM24CS012</strong></div>
+        <div class="detail"><span>Course</span><strong>Computer Science Engineering</strong></div>
+        <div class="detail"><span>College</span><strong>MMEC, Belagavi</strong></div>
+        <div class="detail"><span>Email</span><strong>[Add your email]</strong></div>
+        <div class="detail"><span>Phone</span><strong>[Add your phone number]</strong></div>
+        <div class="detail"><span>Location</span><strong>[Add your city]</strong></div>
+        <div class="detail"><span>GitHub</span><strong>[Add your GitHub username]</strong></div>
+      </div>
+    </section>
+
+    <section class="section" id="resume">
+      <p class="eyebrow">PROFILE</p><h2 class="section-title">Resume</h2>
+      <div class="resume-panel">
+        <div><h3>Basavaraja</h3><p class="muted">Computer Science Engineering Student · MMEC, Belagavi</p></div>
+        <div class="resume-block"><h4>Career objective</h4><p>To develop my technical knowledge, strengthen my programming skills and gain practical experience by working on meaningful projects.</p></div>
+        <div class="resume-block"><h4>Education</h4><p><strong>Computer Science Engineering</strong><br>MMEC, Belagavi<br>USN: 2MM24CS012</p></div>
+        <div class="resume-block"><h4>Technical skills</h4><p>C · Python basics · HTML · CSS · JavaScript basics · UNIX basics</p></div>
+        <div class="resume-block"><h4>Projects</h4><p>Add your academic and personal projects here, with a short description and links to their source code.</p></div>
+        <button class="button primary" onclick="window.print()">Print / Save Resume as PDF</button>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <p class="eyebrow">WHAT I'M LEARNING</p><h2 class="section-title">Skills</h2>
+      <div class="skill-list"><span>C Programming</span><span>Python</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>UNIX</span><span>Web Development</span></div>
+    </section>
+
+    <section class="section" id="github">
+      <p class="eyebrow">MY CODE</p><h2 class="section-title">GitHub</h2>
+      <div class="github-panel">
+        <div><h3>Explore my projects</h3><p class="muted">Add your GitHub username in <code>script.js</code> to activate this profile link.</p></div>
+        <a class="button secondary" id="githubLink" href="https://github.com/" target="_blank" rel="noopener">Open GitHub ↗</a>
+      </div>
+    </section>
+
+    <section class="section qr-section" id="qr">
+      <p class="eyebrow">SHARE MY WEBSITE</p><h2 class="section-title">Website QR code</h2>
+      <p class="section-text">After publishing this website with GitHub Pages, this QR code will point to your live website address.</p>
+      <div class="qr-panel">
+        <div id="qrcode" aria-label="QR code for this website"></div>
+        <div><p id="qrStatus">Preparing QR code…</p><button class="button primary" id="downloadQr">Download QR Code</button></div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <p class="eyebrow">GET IN TOUCH</p><h2 class="section-title">Contact</h2>
+      <p class="section-text">Email: <a href="mailto:your-email@example.com">Add your email address</a></p>
+    </section>
+  </main>
+  <footer>© <span id="year"></span> Basavaraja · Personal Portfolio</footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

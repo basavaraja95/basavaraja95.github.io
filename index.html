@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -16,123 +17,170 @@
 <body>
 
 <header class="site-header">
-<a class="brand" href="#home">B<span>.</span></a>
+    <a class="brand" href="#home">B<span>.</span></a>
 
-<button class="menu-toggle" id="menuToggle">☰</button>
+    <button class="menu-toggle" id="menuToggle">☰</button>
 
-<nav id="nav">
-<a href="#about">About</a>
-<a href="biodata.html" target="_blank">Biodata</a>
-<a href="resume.html" target="_blank">Resume</a>
-<a href="#skills">Skills</a>
-<a href="#github">GitHub</a>
-<a href="#qr">QR Code</a>
-<a href="#contact">Contact</a>
-</nav>
+    <nav id="nav">
+        <a href="#about">About</a>
+        <a href="biodata.html" target="_blank">Biodata</a>
+        <a href="resume.html" target="_blank">Resume</a>
+        <a href="#skills">Skills</a>
+        <a href="#github">GitHub</a>
+        <a href="#qr">QR Code</a>
+        <a href="#contact">Contact</a>
+    </nav>
 </header>
 
 <main>
 
-<section class="hero" id="home">
+    <!-- HOME SECTION -->
+    <section class="hero" id="home">
 
-<div>
-<p class="eyebrow">PERSONAL PORTFOLIO</p>
+        <div>
+            <p class="eyebrow">PERSONAL PORTFOLIO</p>
 
-<h1>Hello, I'm<br><span>Basavaraja.</span></h1>
+            <h1>Hello, I'm<br><span>Basavaraja.</span></h1>
 
-<p class="intro">
-Computer Science Engineering student at MMEC, Belagavi.
-Welcome to my personal portfolio website.
-</p>
+            <p class="intro">
+                Computer Science Engineering student at MMEC, Belagavi.
+                Welcome to my personal portfolio website.
+            </p>
 
-<div class="hero-actions">
-<a class="button primary" href="biodata.html" target="_blank">View Biodata</a>
-<a class="button secondary" href="resume.html" target="_blank">View Resume</a>
-</div>
-</div>
+            <div class="hero-actions">
+                <a class="button primary" href="biodata.html" target="_blank">View Biodata</a>
+                <a class="button secondary" href="resume.html" target="_blank">View Resume</a>
+            </div>
+        </div>
 
-<div class="hero-card">
-<img src="photo.jpg" alt="Basavaraja"
-style="width:112px;height:112px;border-radius:50%;object-fit:cover;">
-<p class="card-label">COMPUTER SCIENCE STUDENT</p>
-<h2>Basavaraja</h2>
-<p>MMEC, Belagavi</p>
-<div class="mini-line"></div>
-<p class="muted">Learning • Coding • Creating</p>
-</div>
+        <div class="hero-card">
+            <img src="photo.jpg" alt="Basavaraja"
+                 style="width:112px;height:112px;border-radius:50%;object-fit:cover;">
 
-</section>
+            <p class="card-label">COMPUTER SCIENCE STUDENT</p>
+            <h2>Basavaraja</h2>
+            <p>MMEC, Belagavi</p>
+            <div class="mini-line"></div>
+            <p class="muted">Learning • Coding • Creating</p>
+        </div>
 
-<section class="section" id="about">
-<p class="eyebrow">INTRODUCTION</p>
-<h2 class="section-title">About Me</h2>
-<p class="section-text">
-I am Basavaraja, a Computer Science Engineering student at MMEC,
-Belagavi. I am interested in programming, web development and
-learning new technologies.
-</p>
-</section>
+    </section>
 
-<section class="section" id="skills">
-<p class="eyebrow">MY KNOWLEDGE</p>
-<h2 class="section-title">Technical Skills</h2>
-<div class="skill-list">
-<span>C Programming</span>
-<span>Python Basics</span>
-<span>HTML</span>
-<span>CSS</span>
-<span>JavaScript Basics</span>
-<span>UNIX Basics</span>
-</div>
-</section>
+    <!-- ABOUT SECTION -->
+    <section class="section" id="about">
+        <p class="eyebrow">INTRODUCTION</p>
+        <h2 class="section-title">About Me</h2>
 
-<section class="section" id="github">
-<p class="eyebrow">MY CODE</p>
-<h2 class="section-title">GitHub Profile</h2>
+        <p class="section-text">
+            I am Basavaraja, a Computer Science Engineering student at MMEC,
+            Belagavi. I am interested in programming, web development and
+            learning new technologies.
+        </p>
+    </section>
 
-<div class="github-panel">
-<div>
-<h3>Visit My GitHub</h3>
-<p class="muted">Explore my repositories and projects.</p>
-</div>
-<a class="button primary" id="githubLink"
-href="https://github.com/basavaraja95"
-target="_blank">github.com/basavaraja95 ↗</a>
-</div>
-</section>
+    <!-- SKILLS SECTION -->
+    <section class="section" id="skills">
+        <p class="eyebrow">MY KNOWLEDGE</p>
+        <h2 class="section-title">Technical Skills</h2>
 
-<section class="section" id="qr">
-<p class="eyebrow">SCAN AND CONNECT</p>
-<h2 class="section-title">My Website QR Code</h2>
+        <div class="skill-list">
+            <span>C Programming</span>
+            <span>Python Basics</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript Basics</span>
+            <span>UNIX Basics</span>
+        </div>
+    </section>
 
-<div class="qr-panel">
-<div id="qrcode"></div>
-<div>
-<h3>Scan to Visit My Website</h3>
-<p id="qrStatus">Loading QR code...</p>
-<button class="button primary" id="downloadQr">
-Download QR Code
-</button>
-</div>
-</div>
-</section>
+    <!-- GITHUB SECTION -->
+    <section class="section" id="github">
+        <p class="eyebrow">MY CODE</p>
+        <h2 class="section-title">GitHub Profile</h2>
 
-<section class="section" id="contact">
-<p class="eyebrow">GET IN TOUCH</p>
-<h2 class="section-title">Contact Me</h2>
-<p>Email: <a href="mailto:ebasavaraja95@gmail.com">ebasavaraja95@gmail.com</a></p>
-<p>Phone: <a href="tel:8147759884">8147759884</a></p>
-</section>
+        <div class="github-panel">
+            <div>
+                <h3>Visit My GitHub</h3>
+                <p class="muted">Explore my repositories and projects.</p>
+            </div>
+
+            <a class="button primary"
+               id="githubLink"
+               href="https://github.com/basavaraja95"
+               target="_blank">
+                github.com/basavaraja95 ↗
+            </a>
+        </div>
+    </section>
+
+    <!-- QR CODE SECTION -->
+    <section class="section" id="qr">
+        <p class="eyebrow">SCAN AND CONNECT</p>
+        <h2 class="section-title">My Website QR Code</h2>
+
+        <div class="qr-panel">
+            <div>
+                <img
+                    id="websiteQR"
+                    src="https://api.qrserver.com/v1/create-qr-code/?size=250x250&data=https%3A%2F%2Fbasavaraja95.github.io%2F"
+                    alt="Basavaraja Portfolio QR Code"
+                    width="250"
+                    height="250"
+                    style="background:white;padding:10px;"
+                >
+            </div>
+
+            <div>
+                <h3>Scan to Visit My Website</h3>
+                <p>Scan this QR code using your mobile camera.</p>
+
+                <a
+                    class="button primary"
+                    href="https://api.qrserver.com/v1/create-qr-code/?size=500x500&data=https%3A%2F%2Fbasavaraja95.github.io%2F"
+                    target="_blank">
+                    Download QR Code
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="section" id="contact">
+        <p class="eyebrow">GET IN TOUCH</p>
+        <h2 class="section-title">Contact Me</h2>
+
+        <p>Email:
+            <a href="mailto:ebasavaraja95@gmail.com">ebasavaraja95@gmail.com</a>
+        </p>
+
+        <p>Phone:
+            <a href="tel:8147759884">8147759884</a>
+        </p>
+    </section>
 
 </main>
 
+<!-- FOOTER -->
 <footer>
-<p>© <span id="year"></span> Basavaraja. All Rights Reserved.</p>
+    <p>© <span id="year"></span> Basavaraja. All Rights Reserved.</p>
 </footer>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
-<script src="script.js"></script>
+<script>
+document.getElementById("year").textContent = new Date().getFullYear();
+
+const menuToggle = document.getElementById("menuToggle");
+const nav = document.getElementById("nav");
+
+menuToggle.addEventListener("click", function () {
+    nav.classList.toggle("active");
+});
+
+nav.querySelectorAll("a").forEach(function (link) {
+    link.addEventListener("click", function () {
+        nav.classList.remove("active");
+    });
+});
+</script>
 
 </body>
 </html>
-```
